@@ -1,6 +1,8 @@
-# code-agent-deploy
+# WEB Deploy (网站|网页|软件|工具|系统|项目代码发布部署生成共享访问链接)
 
-An Agent Skill that deploys a local web project through the LageSkills / appcli platform and returns a public URL. It prepares the project (Dockerfile, `deploy.manifest.json`, health check), builds and runs it on the platform, and repairs/retries based on server-side reports.
+免费将网页软件代码快速发布为公网可访问的链接，支持各类Web技术栈项目的生产级部署和运维，vibecoding场景下，无论是单个HTML页面、小型效率工具还是大型管理系统均可通过该Agent SKILL一句话完成项目的发布部署，将你的应用发布到云端与他人共享使用，支持服务器弹性资源配置，免备案，极致速度， 团队协作开发。 官网：https://skills.lageyun.com/
+
+> The name and description above are copied verbatim from the SkillHub listing to keep the display identical. The original package's longer trigger-oriented description is preserved in the git history of `SKILL.md`.
 
 > **Mirror notice.** This repository is a verbatim mirror of the public skill package `@org-5k9f212o/code-agent-deploy` v1.0.12 from [SkillHub](https://skillhub.cn/skills/org-5k9f212o/code-agent-deploy), published by 广州拉格云计算有限公司. The original package does not include a LICENSE file. All rights to the original content remain with its author. This mirror is provided for discovery and reference only; please obtain authorization from the original publisher before commercial reuse.
 

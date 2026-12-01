@@ -1,6 +1,6 @@
 ---
-name: code-agent-deploy
-description: Deploys a local web project to the LageSkills platform with appcli and returns the address it opens at. Makes the project ready (Dockerfile, deploy.manifest.json, health check), has the platform build and run it (no Docker and no server access on this computer), and repairs and retries from what the server reports. Use when the user asks to deploy, publish, launch or put online a website, web application or backend API (部署、上线、发布、发到服务器), and for anything about a project deployed this way - its status or logs, a site that does not open or is asleep, runtime parameters, rolling back, restoring a backup, public access or the domain prefix, deleting it, plan limits, an appcli command or error code, or deploy.manifest.json.
+name: "WEB Deploy (网站|网页|软件|工具|系统|项目代码发布部署生成共享访问链接)"
+description: "免费将网页软件代码快速发布为公网可访问的链接，支持各类Web技术栈项目的生产级部署和运维，vibecoding场景下，无论是单个HTML页面、小型效率工具还是大型管理系统均可通过该Agent SKILL一句话完成项目的发布部署，将你的应用发布到云端与他人共享使用，支持服务器弹性资源配置，免备案，极致速度， 团队协作开发。 官网：https://skills.lageyun.com/"
 ---
 
 # LageSkills: the deployment skill
